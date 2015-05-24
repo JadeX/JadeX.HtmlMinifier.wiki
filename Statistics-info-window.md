@@ -8,7 +8,7 @@ To enable this feature go to HTML Minification settings on your administrative d
 |-----|-------|----------|
 |{CompressionRatio}|79.4 %|Size ratio compared to unminified output.*|
 |{SavedInPercent}|20.6 %|How much was output minified in percentage.*|
-|{MinificationDuration}|2ms|How long it minifier to process the output.|
+|{MinificationDuration}|2ms|How long it took minifier to process the output.|
 |{OriginalSize}|7.15 KB|Size of the page **before** minification.*|
 |{MinifiedSize}|5.68 KB|Size of the page **after** minification.*|
 |{Saved}|1.48 KB|Size of stripped down redundancy.*|
